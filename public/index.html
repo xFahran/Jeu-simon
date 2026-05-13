@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Jeu Simon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="user-info"></div>
+  <h1>Simon Game</h1>
+  <div id="simon-board">
+    <button class="color-btn" id="green"></button>
+    <button class="color-btn" id="red"></button>
+    <button class="color-btn" id="yellow"></button>
+    <button class="color-btn" id="blue"></button>
+  </div>
+  <div id="score-info">
+    <div>Votre meilleur score : <span id="best-score">0</span></div>
+    <div>Votre score actuel : <span id="current-score">0</span></div>
+  </div>
+  <button id="start-btn">Démarrer</button>
+  <button id="logout-btn">Déconnexion</button>
+  <script src="main.js"></script>
+  <script src="simon.js"></script>
+</body>
+</html>
